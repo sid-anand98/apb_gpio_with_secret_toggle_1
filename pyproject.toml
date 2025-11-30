@@ -1,0 +1,10 @@
+[project]
+name = "apb-gpio-oa"
+version = "0.1.0"
+description = "APB3 GPIO Controller with Secret Output Toggle - Verilog RTL implementation and test suite"
+requires-python = ">=3.10"
+dependencies = [
+    "cocotb>=1.8.0",
+    "pytest>=7.0.0",
+    "pytest-xdist>=3.0.0",
+]
